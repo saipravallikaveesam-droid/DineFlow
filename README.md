@@ -17,4 +17,4 @@ For phone testing on the same Wi-Fi, run Vite with `npm run dev -- --host 0.0.0.
 
 Click below to watch the project demonstration:
 
-[Watch Demo Video](https://drive.google.com/file/d/YOUR_FILE_ID/view)
+[Watch Demo Video](https://drive.google.com/file/d/1nJXsvziou3RY7cO9sRDZRw-poej3Iwzh/view?usp=sharing)
